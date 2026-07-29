@@ -23,14 +23,14 @@ export const partners = {
     role: "Expert em Controladoria",
     accent: "finance" as const,
     bio: "Bacharel em Ciências Contábeis com MBA em Controladoria e Gestão Comercial. Especialista em estruturar a saúde financeira de empresas, transformando números brutos em estratégias de rentabilidade e crescimento comercial previsível.",
-    photo: "/images/lisley-diger.png",
+    photo: "./images/lisley-diger.png",
   },
   manoel: {
     name: "Manoel Diger",
     role: "Mestre em Dados e Logística",
     accent: "tech" as const,
     bio: "Especialista em Logística com profundo domínio em Power BI e desenvolvimento de softwares customizados. Sua missão é garantir a fluidez operacional e a visibilidade de dados em tempo real para decisões sem margem de erro.",
-    photo: "/images/manoel-diger.png",
+    photo: "./images/manoel-diger.png",
   },
 };
 
