@@ -4,6 +4,7 @@ import path from 'path'
 
 export default defineConfig({
   plugins: [react()],
+  base: '/L-M/', // Fix para o GitHub Pages encontrar os arquivos JS, CSS e favicon
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src'),
