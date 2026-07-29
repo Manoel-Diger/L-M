@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Design system L&M Diger Consultoria.
+  Base herdada do portfólio de referência (dark navy, gradiente azul->roxo).
+  Acento adicional "finance" (esmeralda/dourado) para representar a frente
+  financeira da consultoria, convivendo com o acento "tech" (azul/roxo) que
+  representa a frente de dados/logística. As duas cores só se encontram
+  visualmente no slide de Integração — reforçando o conceito central do
+  negócio: duas especialidades, uma só estratégia.
+*/
+
+@layer base {
+  :root {
+    --background: 222 20% 7%;
+    --foreground: 210 40% 98%;
+
+    --card: 222 18% 10%;
+    --card-foreground: 210 40% 98%;
+
+    --primary: 240 84% 65%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 270 55% 42%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 222 15% 15%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 190 90% 62%;
+    --accent-foreground: 0 0% 8%;
+
+    --border: 222 15% 20%;
+    --input: 222 15% 15%;
+    --ring: 240 84% 65%;
+
+    --tech: 240 84% 65%;
+    --tech-foreground: 0 0% 100%;
+
+    --finance: 160 70% 45%;
+    --finance-foreground: 0 0% 100%;
+
+    --gradient-tech: linear-gradient(135deg, hsl(240 84% 65%), hsl(270 80% 62%));
+    --gradient-finance: linear-gradient(135deg, hsl(160 70% 45%), hsl(45 90% 55%));
+    --gradient-hero: linear-gradient(180deg, hsl(222 20% 7%), hsl(230 30% 10%));
+    --gradient-card: linear-gradient(135deg, hsl(222 18% 10%), hsl(230 20% 13%));
+
+    --shadow-glow-tech: 0 0 40px hsl(240 84% 65% / 0.28);
+    --shadow-glow-finance: 0 0 40px hsl(160 70% 45% / 0.25);
+    --shadow-card: 0 10px 30px -8px hsl(0 0% 0% / 0.55);
+
+    --radius: 1rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-inter antialiased;
+    overscroll-behavior-y: none;
+  }
+}
+
+@layer utilities {
+  .bg-hero {
+    background: var(--gradient-hero);
+  }
+  .bg-gradient-tech {
+    background: var(--gradient-tech);
+  }
+  .bg-gradient-finance {
+    background: var(--gradient-finance);
+  }
+  .bg-gradient-card {
+    background: var(--gradient-card);
+  }
+  .shadow-glow-tech {
+    box-shadow: var(--shadow-glow-tech);
+  }
+  .shadow-glow-finance {
+    box-shadow: var(--shadow-glow-finance);
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .text-gradient-tech {
+    background: var(--gradient-tech);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .text-gradient-finance {
+    background: var(--gradient-finance);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
