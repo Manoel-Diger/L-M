@@ -14,6 +14,9 @@ export default {
       },
     },
     extend: {
+      screens: {
+        xs: "380px",
+      },
       fontFamily: {
         display: ["Space Grotesk", "sans-serif"],
         inter: ["Inter", "sans-serif"],
